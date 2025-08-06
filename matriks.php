@@ -15,7 +15,7 @@ require "include/conn.php";
           </a>
         </header>
         <div class="page-heading">
-          <h3>Matrik</h3>
+          <h3>Matriks</h3>
         </div>
         <div class="page-content">
           <section class="row">
@@ -42,7 +42,7 @@ Rij = ( Xij/max{Xij} )</p>
                   <div class="table-responsive" id="decision-matrix">
                   <table class="table table-striped mb-0">
                   <caption>
-        Matrik Keputusan(X)
+        Matriks Keputusan(X)
     </caption>
     <tr>
         <th rowspan='2'>Alternatif</th>
@@ -190,7 +190,7 @@ $result->free();
             <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable" role="document">
                 <div class="modal-content">
                     <div class="modal-header">
-                        <h4 class="modal-title" id="myModalLabel33">Isi Nilai Kandidat </h4>
+                        <h4 class="modal-title" id="myModalLabel33">Isi Nilai Karyawan </h4>
                         <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close">
                             <i data-feather="x"></i>
                         </button>
@@ -259,7 +259,7 @@ $result->free();
                         <img src="assets/images/logo.png" alt="Logo" style="height: 50px;">
                     </td>
                     <td style="text-align: center;">
-                        <h4>Jl. Bidara Raya No.1, RT.9/RW.5, Pejagalan, Kec. Penjaringan, Jkt Utara, Daerah Khusus Ibukota Jakarta 14450</h4>
+                        <h4>Komplek Ruko Mega Glodok, JL. Angkasa, Kavling B-6 No.6 Blok D, Kec. Kemayoran, Daerah Khusus Ibukota Jakarta 10610</h4>
                     </td>
                 </tr>
             </table>
@@ -268,7 +268,7 @@ $result->free();
         <div id="print-footer" style="display:none; text-align:right;">
             <p>Jakarta, <?php echo date('l, d F Y'); ?></p>
             <br><br><br>
-            <p>Pimpinan</p>
+            <p>Manager</p>
         </div>
 
         <?php require "layout/js.php";?>

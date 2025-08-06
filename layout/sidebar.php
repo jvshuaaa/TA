@@ -4,7 +4,7 @@
             <div class="d-flex justify-content-between">
                 <div class="logo">
                     <a href="./index.php">
-                        <img src="assets/images/logo.png" alt="Logo" style="height: 40px; width: auto;">
+                        <img src="assets/images/logo1.png" alt="Logo" style="height: 80px; width: auto;">
                     </a>
                 </div>
                 <div class="toggler">

@@ -1,11 +1,11 @@
 <footer>
     <div class="footer clearfix mb-0 text-muted">
         <div class="float-start">
-            <p>2024 &copy; SPK - SAW Method</p>
+            <p>2025 &copy; PT. Darshi Lestari International</p>
         </div>
         <div class="float-end">
-            <p>Crafted with <span class="text-danger"><i class="bi bi-heart"></i></span> by <a
-                    href="http://github.com/ghalibassaidy">.</a></p>
+            <p>SPK <span class="text-danger"></span> by Jv<a
+                    href="https://github.com/jvshuaaa">.</a></p>
         </div>
     </div>
 </footer>

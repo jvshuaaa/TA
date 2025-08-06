@@ -37,14 +37,11 @@ CREATE TABLE `saw_alternatives` (
 --
 
 INSERT INTO `saw_alternatives` (`id_alternative`, `name`) VALUES
-(1, 'Heru Heryana'),
-(2, 'Rustam  Effendy'),
-(3, 'Denny Fachruddin '),
-(4, 'Maryono'),
-(5, 'Edih Sugandi'),
-(6, 'Syafrudin'),
-(7, 'Sopian'),
-(8, 'Slamet Mulyono');
+(1, 'Budi'),
+(2, 'Jonathan'),
+(3, 'Melia '),
+(4, 'Restu'),
+(5, 'Priscilla');
 
 -- --------------------------------------------------------
 
@@ -64,11 +61,11 @@ CREATE TABLE `saw_criterias` (
 --
 
 INSERT INTO `saw_criterias` (`id_criteria`, `criteria`, `weight`, `attribute`) VALUES
-(1, 'Kehadiran', 0.27, 'benefit'),
-(2, 'Bertanggung Jawab', 0.2, 'benefit'),
-(3, 'Inisiatif', 0.2, 'benefit'),
-(4, 'Kinerja', 0.13, 'benefit'),
-(5, 'Kerja sama', 0.2, 'benefit');
+(1, 'Komunikasi', 0.15, 'benefit'),
+(2, 'Ramah', 0.15, 'benefit'),
+(3, 'Tanggung Jawab', 0.2, 'benefit'),
+(4, 'Kehadiran dan Ketepatan Waktu', 0.3, 'benefit'),
+(5, 'Loyalitas', 0.2, 'benefit');
 
 -- --------------------------------------------------------
 
@@ -90,8 +87,8 @@ INSERT INTO `saw_evaluations` (`id_alternative`, `id_criteria`, `value`) VALUES
 (5, 5, 3),
 (5, 4, 6),
 (5, 3, 7),
-(5, 2, 6),
-(5, 1, 5),
+(10, 10, 10),
+(5, 8, 5),
 (4, 5, 3),
 (4, 4, 3),
 (4, 3, 4),
@@ -120,7 +117,7 @@ INSERT INTO `saw_evaluations` (`id_alternative`, `id_criteria`, `value`) VALUES
 --
 
 CREATE TABLE `saw_users` (
-  `id_user` int(11) NOT NULL,
+  `id_user` int(15) NOT NULL,
   `username` varchar(50) DEFAULT NULL,
   `password` varchar(150) DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
@@ -130,7 +127,7 @@ CREATE TABLE `saw_users` (
 --
 
 INSERT INTO `saw_users` (`id_user`, `username`, `password`) VALUES
-(1, 'admin', '21232f297a57a5a743894a0e4a801fc3');
+(1, 'admin', 'capekdeh');
 
 --
 -- Indexes for dumped tables

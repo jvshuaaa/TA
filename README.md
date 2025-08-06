@@ -10,7 +10,7 @@ Langkah Penyelesaian Simple Additive Weighting (SAW) adalah sebagai berikut :
 
 **Cara Instalasi**
 Download terlebih dahulu dengan
-`https://github.com/rickyginting/spksaw.git`
+https://github.com/rickyginting/spksaw.git
 Import database di folder db/db_saw.sql
 
 ![Screenshot (35)](https://user-images.githubusercontent.com/46182403/120494446-0775ff00-c3e6-11eb-9ecd-7bc4a15e7761.png)

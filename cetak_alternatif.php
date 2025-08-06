@@ -26,7 +26,7 @@
         }
 
         .kop-surat img {
-            width: 180px;
+            width: 80px;
             height: auto;
             float: left;
         }
@@ -59,10 +59,10 @@
     </head>
     <body onload="window.print()">
     <div class="kop-surat">
-        <img src="assets/images/logo.PNG" alt="Logo Sekolah"> <!-- Sesuaikan path logo -->
-        <h2>PT SiBalec</h2>
-        <h3>Jl. Bidara Raya No.1, RT.9/RW.5, Pejagalan, Kec. Penjaringan, Jkt Utara, Daerah Khusus Ibukota Jakarta 14450</h3>
-        <p>Telp: (021) 843367483 | Email: Sibalec12@yahoo.com</p>
+        <img src="assets/images/logo1.PNG" alt="Logo Sekolah"> <!-- Sesuaikan path logo -->
+        <h2>PT Darshi Lestari International</h2>
+        <h3>Komplek Ruko Mega Glodok, JL. Angkasa, Kavling B-6 No.6 Blok D, Kec. Kemayoran, Daerah Khusus Ibukota Jakarta 10610</h3>
+        <p>Telp: (021) 29070314 | Email: darshiitllestari@gmail.com</p>
         <hr>
     </div>
 
@@ -95,8 +95,9 @@
             </table>
         </div>
         <div class="tanda-tangan">
-        <p>Jakarta Utara, <?php echo date('d F Y'); ?></p>
-        <p>____________________________</p>
-        <p>Pemimpin</p>
+        <p>Jakarta Pusat, <?php echo date('d F Y'); ?></p>
+        <p>________________________</p>
+        <p><strong>Manager</strong></p>
+        
     </body>
 </html>

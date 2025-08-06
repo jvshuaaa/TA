@@ -40,8 +40,8 @@
             <div class="col-lg-7 d-none d-lg-block">
                 <div id="auth-right" class="text-center d-flex flex-column justify-content-center align-items-center">
                     <!-- Menambahkan logo yang lebih besar dan nama PT dengan warna hitam pekat -->
-                    <img src="assets/images/logo.png" alt="Logo PT SiBalec" width="600" class="mb-4">
-                    <h2 style="color: #000; font-weight: 800;">PT SiBalec</h2>
+                    <img src="assets/images/logo1.png" alt="Logo PT Darshi Lestari International" width="400" class="mb-4">
+                    <h2 style="color: #FFF; font-weight: 800;">PT. Darshi Lestari Internartional</h2>
                 </div>
             </div>
         </div>

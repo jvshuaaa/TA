@@ -33,6 +33,7 @@ require "R.php";
                 <div class="table-responsive">
                   <table class="table table-striped mb-0" id="preference-table">
                     <caption>Nilai Preferensi (P)</caption>
+                    <caption>Note: Hasil yang paling tinggi adalah karyawan terbaik</caption>
                     <tr>
                       <th>No</th>
                       <th>Alternatif</th>

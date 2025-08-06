@@ -19,20 +19,25 @@
                         <div class="col-12">
                             <div class="card">
                                 <div class="card-header">
-                                    <h4>Sistem Pendukung Keputusan Karyawan Terbaik</h4>
+                                    <h4>Sistem Pendukung Keputusan Karyawan Terbaik dengan Metode SAW</h4>
                                 </div>
                                 <div class="card-content">
                                     <div class="card-body">
                                         <p class="card-text">
-                                            Metode Simple Additive Weighting (SAW) sering juga dikenal istilah metode
-                                            penjumlahan terbobot. Konsep dasar metode SAW adalah mencari penjumlahan
-                                            terbobot dari rating kinerja pada setiap alternatif pada semua atribut
-                                            (Fishburn 1967). SAW dapat dianggap sebagai cara yang paling mudah dan
-                                            intuitif untuk menangani masalah Multiple Criteria Decision-Making MCDM,
-                                            karena fungsi linear additive dapat mewakili preferensi pembuat keputusan
-                                            (Decision-Making, DM). Hal tersebut dapat dibenarkan, namun, hanya ketika
-                                            asumsi preference independence (Keeney & Raiffa 1976) atau preference
-                                            separability (Gorman 1968) terpenuhi.
+                                            Sistem Pendukung Keputusan adalah suatu sistem informasi 
+                                            yang menggunakan model-model keputusan, basis data, dan pemikiran 
+                                            manajer sendiri atau Decision Support System (DSS) adalah sebuah
+                                            sebuah sistem yang mampu memberikan kemampuan pemecahan masalah maupun kemampuan 
+                                            pengkomunikasian untuk masalah dengan kondisi semi terstruktur dan tak terstruktur.
+                                            
+                                        <p class="card card-text">
+                                            Metode SAW (Simple Additive Weighting) adalah suatu metode yang mencari 
+                                            penjumlah terbobot dari rating kinerja pada setiap alternatif dari semua kriteria. 
+                                            Metode ini memerlukan langkah perhitungan ternormalisasi (R) dan
+                                            normalisasi matriks keputusan (X) ke suatu skala yang dapat dibandingkan 
+                                            dengan semua rating alternatif yang ada. 
+                                            “Metode Simple Additive Weighting" mengenal adanya 2 (dua) atribut yaitu 
+                                            kriteria keuntungan (benefit) dan kriteria biaya (cost).
                                         </p>
                                         <hr>
                                         <p class="card-text">
